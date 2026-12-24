@@ -1,0 +1,101 @@
+{
+  "format-version" : 2,
+  "table-uuid" : "a1903d7f-8836-400b-b0f9-0999d4ffde31",
+  "location" : "/home/jovyan/work/warehouse/gold/skill_stacks_salary",
+  "last-sequence-number" : 1,
+  "last-updated-ms" : 1798100591449,
+  "last-column-id" : 5,
+  "current-schema-id" : 0,
+  "schemas" : [ {
+    "type" : "struct",
+    "schema-id" : 0,
+    "fields" : [ {
+      "id" : 1,
+      "name" : "stack_size",
+      "required" : false,
+      "type" : "int"
+    }, {
+      "id" : 2,
+      "name" : "skill_stack",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 3,
+      "name" : "vacancies_count",
+      "required" : false,
+      "type" : "long"
+    }, {
+      "id" : 4,
+      "name" : "salary_vacancies_count",
+      "required" : false,
+      "type" : "long"
+    }, {
+      "id" : 5,
+      "name" : "median_salary_net",
+      "required" : false,
+      "type" : "double"
+    } ]
+  } ],
+  "default-spec-id" : 0,
+  "partition-specs" : [ {
+    "spec-id" : 0,
+    "fields" : [ ]
+  } ],
+  "last-partition-id" : 999,
+  "default-sort-order-id" : 0,
+  "sort-orders" : [ {
+    "order-id" : 0,
+    "fields" : [ ]
+  } ],
+  "properties" : {
+    "owner" : "jovyan",
+    "write.format.default" : "parquet",
+    "write.parquet.compression-codec" : "zstd"
+  },
+  "current-snapshot-id" : 5853469013059863546,
+  "refs" : {
+    "hw3" : {
+      "snapshot-id" : 5853469013059863546,
+      "type" : "tag"
+    },
+    "main" : {
+      "snapshot-id" : 5853469013059863546,
+      "type" : "branch"
+    }
+  },
+  "snapshots" : [ {
+    "sequence-number" : 1,
+    "snapshot-id" : 5853469013059863546,
+    "timestamp-ms" : 1798100420459,
+    "summary" : {
+      "operation" : "append",
+      "spark.app.id" : "local-1798100363765",
+      "added-data-files" : "4",
+      "added-records" : "165879",
+      "added-files-size" : "1309634",
+      "changed-partition-count" : "1",
+      "total-records" : "165879",
+      "total-files-size" : "1309634",
+      "total-data-files" : "4",
+      "total-delete-files" : "0",
+      "total-position-deletes" : "0",
+      "total-equality-deletes" : "0",
+      "engine-version" : "3.5.3",
+      "app-id" : "local-1798100363765",
+      "engine-name" : "spark",
+      "iceberg-version" : "Apache Iceberg 1.7.1 (commit 4a432839233f2343a9eae8255532f911f06358ef)"
+    },
+    "manifest-list" : "/home/jovyan/work/warehouse/gold/skill_stacks_salary/metadata/snap-5853469013059863546-1-f375cfbd-4bb6-4942-a901-52fff7087c88.avro",
+    "schema-id" : 0
+  } ],
+  "statistics" : [ ],
+  "partition-statistics" : [ ],
+  "snapshot-log" : [ {
+    "timestamp-ms" : 1798100420459,
+    "snapshot-id" : 5853469013059863546
+  } ],
+  "metadata-log" : [ {
+    "timestamp-ms" : 1798100420459,
+    "metadata-file" : "/home/jovyan/work/warehouse/gold/skill_stacks_salary/metadata/00000-73db3bdd-83b5-43a1-8791-cfbfd1c89b1e.metadata.json"
+  } ]
+}

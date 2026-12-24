@@ -1,0 +1,199 @@
+{
+  "format-version" : 2,
+  "table-uuid" : "ea15e2bd-3683-443b-863b-9aa61ec2f8a5",
+  "location" : "/home/jovyan/work/warehouse/silver/vacancies_clean",
+  "last-sequence-number" : 1,
+  "last-updated-ms" : 1798100217676,
+  "last-column-id" : 25,
+  "current-schema-id" : 0,
+  "schemas" : [ {
+    "type" : "struct",
+    "schema-id" : 0,
+    "fields" : [ {
+      "id" : 1,
+      "name" : "source",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 2,
+      "name" : "vacancy_id",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 3,
+      "name" : "status",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 4,
+      "name" : "snapshot_date",
+      "required" : false,
+      "type" : "date"
+    }, {
+      "id" : 5,
+      "name" : "published_at",
+      "required" : false,
+      "type" : "timestamptz"
+    }, {
+      "id" : 6,
+      "name" : "area",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 7,
+      "name" : "employer_id",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 8,
+      "name" : "employer_inn",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 9,
+      "name" : "employer_ogrn",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 10,
+      "name" : "employer_name",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 11,
+      "name" : "name",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 12,
+      "name" : "role",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 13,
+      "name" : "sphere",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 14,
+      "name" : "salary_from",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 15,
+      "name" : "salary_to",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 16,
+      "name" : "currency",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 17,
+      "name" : "gross",
+      "required" : false,
+      "type" : "boolean"
+    }, {
+      "id" : 18,
+      "name" : "experience",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 19,
+      "name" : "schedule",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 20,
+      "name" : "employment",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 21,
+      "name" : "description",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 22,
+      "name" : "url",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 23,
+      "name" : "skills",
+      "required" : false,
+      "type" : {
+        "type" : "list",
+        "element-id" : 25,
+        "element" : "string",
+        "element-required" : false
+      }
+    }, {
+      "id" : 24,
+      "name" : "salary_net",
+      "required" : false,
+      "type" : "double"
+    } ]
+  } ],
+  "default-spec-id" : 0,
+  "partition-specs" : [ {
+    "spec-id" : 0,
+    "fields" : [ {
+      "name" : "published_at_month",
+      "transform" : "month",
+      "source-id" : 5,
+      "field-id" : 1000
+    } ]
+  } ],
+  "last-partition-id" : 1000,
+  "default-sort-order-id" : 0,
+  "sort-orders" : [ {
+    "order-id" : 0,
+    "fields" : [ ]
+  } ],
+  "properties" : {
+    "owner" : "jovyan",
+    "write.format.default" : "parquet",
+    "write.parquet.compression-codec" : "zstd"
+  },
+  "current-snapshot-id" : 8955337403745133943,
+  "refs" : {
+    "main" : {
+      "snapshot-id" : 8955337403745133943,
+      "type" : "branch"
+    }
+  },
+  "snapshots" : [ {
+    "sequence-number" : 1,
+    "snapshot-id" : 8955337403745133943,
+    "timestamp-ms" : 1798100217676,
+    "summary" : {
+      "operation" : "append",
+      "spark.app.id" : "local-1798100152010",
+      "added-data-files" : "10",
+      "added-records" : "5158",
+      "added-files-size" : "3963361",
+      "changed-partition-count" : "10",
+      "total-records" : "5158",
+      "total-files-size" : "3963361",
+      "total-data-files" : "10",
+      "total-delete-files" : "0",
+      "total-position-deletes" : "0",
+      "total-equality-deletes" : "0",
+      "engine-version" : "3.5.3",
+      "app-id" : "local-1798100152010",
+      "engine-name" : "spark",
+      "iceberg-version" : "Apache Iceberg 1.7.1 (commit 4a432839233f2343a9eae8255532f911f06358ef)"
+    },
+    "manifest-list" : "/home/jovyan/work/warehouse/silver/vacancies_clean/metadata/snap-8955337403745133943-1-17285a8c-ab43-4c2c-a706-77038a24f395.avro",
+    "schema-id" : 0
+  } ],
+  "statistics" : [ ],
+  "partition-statistics" : [ ],
+  "snapshot-log" : [ {
+    "timestamp-ms" : 1798100217676,
+    "snapshot-id" : 8955337403745133943
+  } ],
+  "metadata-log" : [ ]
+}
