@@ -1,0 +1,13 @@
+services:
+  spark-iceberg:
+    image: quay.io/jupyter/pyspark-notebook:spark-3.5.3
+    container_name: spark-iceberg
+    ports:
+      - "8888:8888"
+      - "4040:4040"
+    volumes:
+      - ./:/home/jovyan/work
+    environment:
+      - JUPYTER_TOKEN=iceberg
+      - PYSPARK_PYTHON=python3
+    working_dir: /home/jovyan/work
